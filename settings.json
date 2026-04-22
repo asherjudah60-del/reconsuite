@@ -1,0 +1,10 @@
+{
+  "threads": 32,
+  "timeout": 2.0,
+  "scan_profile": "Standard",
+  "theme": "dark",
+  "network_interface": "Auto",
+  "show_closed_ports": false,
+  "dns_timeout": 5.0,
+  "packet_count": 100
+}
